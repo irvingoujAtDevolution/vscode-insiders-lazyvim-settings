@@ -1,0 +1,304 @@
+[
+    {
+        "key": "ctrl+p",
+        "command": "-extension.vim_ctrl+p",
+        "when": "editorTextFocus && vim.active && vim.use<C-p> && !inDebugRepl || vim.active && vim.use<C-p> && !inDebugRepl && vim.mode == 'CommandlineInProgress' || vim.active && vim.use<C-p> && !inDebugRepl && vim.mode == 'SearchInProgressMode'"
+    },
+    {
+        "key": "ctrl+n ctrl+p",
+        "command": "editor.action.marker.next",
+        "when": "editorFocus"
+    },
+    {
+        "key": "alt+f8",
+        "command": "-editor.action.marker.next",
+        "when": "editorFocus"
+    },
+    {
+        "key": "ctrl+g ctrl+d",
+        "command": "editor.action.revealDefinition",
+        "when": "editorHasDefinitionProvider && editorTextFocus && !isInEmbeddedEditor"
+    },
+    {
+        "key": "f12",
+        "command": "-editor.action.revealDefinition",
+        "when": "editorHasDefinitionProvider && editorTextFocus && !isInEmbeddedEditor"
+    },
+    {
+        "key": "ctrl+g ctrl+d",
+        "command": "editor.action.revealDefinition",
+        "when": "editorHasDefinitionProvider && editorTextFocus && isWeb && !isInEmbeddedEditor"
+    },
+    {
+        "key": "ctrl+f12",
+        "command": "-editor.action.revealDefinition",
+        "when": "editorHasDefinitionProvider && editorTextFocus && isWeb && !isInEmbeddedEditor"
+    },
+    {
+        "key": "ctrl+g ctrl+r",
+        "command": "editor.action.goToReferences",
+        "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor"
+    },
+    {
+        "key": "shift+f12",
+        "command": "-editor.action.goToReferences",
+        "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "editor.debug.action.showDebugHover",
+        "when": "editorTextFocus && inDebugMode"
+    },
+    {
+        "key": "ctrl+k ctrl+i",
+        "command": "-editor.debug.action.showDebugHover",
+        "when": "editorTextFocus && inDebugMode"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "editor.action.showHover",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+k ctrl+i",
+        "command": "-editor.action.showHover",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "workbench.action.showTreeHover",
+        "when": "customTreeView && listFocus && !inputFocus"
+    },
+    {
+        "key": "ctrl+k ctrl+i",
+        "command": "-workbench.action.showTreeHover",
+        "when": "customTreeView && listFocus && !inputFocus"
+    },
+    {
+        "key": "ctrl+c",
+        "command": "-extension.vim_ctrl+c",
+        "when": "editorTextFocus && vim.active && vim.overrideCtrlC && vim.use<C-c> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+a",
+        "command": "-extension.vim_ctrl+a",
+        "when": "editorTextFocus && vim.active && vim.use<C-a> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+v",
+        "command": "extension.vim_ctrl+v",
+        "when": "editorTextFocus && vim.active && vim.use<C-v> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+z",
+        "command": "-extension.vim_ctrl+z",
+        "when": "editorTextFocus && vim.active && vim.use<C-z> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+y",
+        "command": "-extension.vim_ctrl+y",
+        "when": "editorTextFocus && vim.active && vim.use<C-y> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+alt+f",
+        "command": "actions.find",
+        "when": "editorFocus || editorIsOpen"
+    },
+    {
+        "key": "ctrl+f",
+        "command": "-actions.find",
+        "when": "editorFocus || editorIsOpen"
+    },
+    {
+        "key": "ctrl+t ctrl+s",
+        "command": "workbench.action.terminal.split",
+        "when": "terminalFocus && terminalProcessSupported || terminalFocus && terminalWebExtensionContributedProfile"
+    },
+    {
+        "key": "ctrl+shift+5",
+        "command": "-workbench.action.terminal.split",
+        "when": "terminalFocus && terminalProcessSupported || terminalFocus && terminalWebExtensionContributedProfile"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "-extension.vim_ctrl+h",
+        "when": "editorTextFocus && vim.active && vim.use<C-h> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+alt+down",
+        "command": "workbench.action.terminal.focusNext",
+        "when": "terminalFocus && terminalHasBeenCreated && !terminalEditorFocus || terminalFocus && terminalProcessSupported && !terminalEditorFocus"
+    },
+    {
+        "key": "ctrl+pagedown",
+        "command": "-workbench.action.terminal.focusNext",
+        "when": "terminalFocus && terminalHasBeenCreated && !terminalEditorFocus || terminalFocus && terminalProcessSupported && !terminalEditorFocus"
+    },
+    {
+        "key": "ctrl+alt+up",
+        "command": "workbench.action.terminal.focusPrevious",
+        "when": "terminalFocus && terminalHasBeenCreated && !terminalEditorFocus || terminalFocus && terminalProcessSupported && !terminalEditorFocus"
+    },
+    {
+        "key": "ctrl+pageup",
+        "command": "-workbench.action.terminal.focusPrevious",
+        "when": "terminalFocus && terminalHasBeenCreated && !terminalEditorFocus || terminalFocus && terminalProcessSupported && !terminalEditorFocus"
+    },
+    {
+        "key": "delete",
+        "command": "-workbench.action.terminal.killActiveTab",
+        "when": "terminalHasBeenCreated && terminalTabsFocus || terminalIsOpen && terminalTabsFocus || terminalProcessSupported && terminalTabsFocus"
+    },
+    {
+        "key": "ctrl+t ctrl+d",
+        "command": "workbench.action.terminal.kill"
+    },
+    {
+        "key": "ctrl+t ctrl+c",
+        "command": "workbench.action.terminal.new",
+        "when": "terminalProcessSupported || terminalWebExtensionContributedProfile"
+    },
+    {
+        "key": "ctrl+shift+`",
+        "command": "-workbench.action.terminal.new",
+        "when": "terminalProcessSupported || terminalWebExtensionContributedProfile"
+    },
+    {
+        "key": "ctrl+f ctrl+c",
+        "command": "workbench.panel.chat.view.copilot.focus"
+    },
+    {
+        "key": "ctrl+f ctrl+1",
+        "command": "workbench.action.focusFirstEditorGroup"
+    },
+    {
+        "key": "ctrl+1",
+        "command": "-workbench.action.focusFirstEditorGroup"
+    },
+    {
+        "key": "ctrl+f ctrl+2",
+        "command": "workbench.action.focusSecondEditorGroup"
+    },
+    {
+        "key": "ctrl+2",
+        "command": "-workbench.action.focusSecondEditorGroup"
+    },
+    {
+        "key": "ctrl+f ctrl+3",
+        "command": "workbench.action.focusThirdEditorGroup"
+    },
+    {
+        "key": "ctrl+3",
+        "command": "-workbench.action.focusThirdEditorGroup"
+    },
+    {
+        "key": "ctrl+f ctrl+f",
+        "command": "workbench.explorer.fileView.focus"
+    },
+    {
+        "key": "ctrl+t ctrl+f",
+        "command": "workbench.action.terminal.focusFind",
+        "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported"
+    },
+    {
+        "key": "ctrl+f",
+        "command": "-workbench.action.terminal.focusFind",
+        "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported"
+    },
+    {
+        "key": "ctrl+r ctrl+n",
+        "command": "editor.action.rename",
+        "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "f2",
+        "command": "-editor.action.rename",
+        "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "ctrl+shift+o",
+        "command": "workbench.action.showAllSymbols"
+    },
+    {
+        "key": "ctrl+t",
+        "command": "-workbench.action.showAllSymbols"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "explorer.newFile",
+        "when": "explorerViewletFocus"
+    },
+    {
+        "key": "ctrl+alt+f",
+        "command": "workbench.action.terminal.findNext",
+        "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported"
+    },
+    {
+        "key": "f3",
+        "command": "-workbench.action.terminal.findNext",
+        "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported"
+    },
+    {
+        "key": "ctrl+t ctrl+t",
+        "command": "workbench.action.terminal.toggleTerminal",
+    },
+    { "key": "ctrl+`",          "command": "workbench.action.terminal.toggleTerminal" },
+    { "key": "ctrl+backquote",  "command": "workbench.action.terminal.toggleTerminal" },
+    { "key": "ctrl+oem_8",      "command": "workbench.action.terminal.toggleTerminal" },
+
+    // LazyVim-style pane navigation across editor groups, side bar, panel, and terminal.
+    { "key": "ctrl+h", "command": "workbench.action.navigateLeft", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+h", "command": "workbench.action.navigateLeft", "when": "terminalFocus" },
+    { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "terminalFocus" },
+    { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "terminalFocus" },
+    { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "terminalFocus" },
+    { "key": "ctrl+h", "command": "workbench.action.navigateLeft", "when": "sideBarFocus || panelFocus" },
+    { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "sideBarFocus || panelFocus" },
+    { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "sideBarFocus || panelFocus" },
+    { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "sideBarFocus || panelFocus" },
+
+    // Match the Zed terminal toggle: editor -> focus terminal, terminal -> hide panel.
+    { "key": "ctrl+/", "command": "workbench.action.terminal.focus", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+/", "command": "workbench.action.terminal.toggleTerminal", "when": "terminalFocus" },
+    { "key": "ctrl+oem_2", "command": "workbench.action.terminal.focus", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+oem_2", "command": "workbench.action.terminal.toggleTerminal", "when": "terminalFocus" },
+
+    // Agent/Copilot Chat: focus with ctrl+\\ from editor, return focus left from panel without closing.
+    { "key": "ctrl+\\", "command": "workbench.panel.chat.view.copilot.focus", "when": "editorTextFocus && vim.active" },
+    { "key": "ctrl+\\", "command": "workbench.action.navigateLeft", "when": "panelFocus" },
+    { "key": "q", "command": "workbench.action.closePanel", "when": "panelFocus && !inputFocus" },
+
+    // LazyVim-like Explorer operation keys.
+    { "key": "q", "command": "workbench.action.closeSidebar", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "a", "command": "explorer.newFile", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "shift+a", "command": "explorer.newFolder", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "r", "command": "renameFile", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "shift+r", "command": "renameFile", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "d", "command": "deleteFile", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "shift+d", "command": "deleteFile", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "x", "command": "filesExplorer.cut", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "c", "command": "filesExplorer.copy", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "p", "command": "filesExplorer.paste", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "j", "command": "list.focusDown", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "k", "command": "list.focusUp", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "h", "command": "list.collapse", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "l", "command": "list.expand", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "g g", "command": "list.focusFirst", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "shift+g", "command": "list.focusLast", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "enter", "command": "list.select", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "o", "command": "list.select", "when": "filesExplorerFocus && !inputFocus" },
+    { "key": "/", "command": "list.find", "when": "filesExplorerFocus && !inputFocus" },
+
+    // Keep the standard completion trigger explicit.
+    { "key": "ctrl+space", "command": "editor.action.triggerSuggest", "when": "editorTextFocus" },
+
+    // Restore native Vim jump list behavior in VSCodeVim.
+    { "key": "ctrl+o", "command": "extension.vim_ctrl+o", "when": "editorTextFocus && vim.active && vim.use<C-o> && !inDebugRepl" },
+    { "key": "ctrl+i", "command": "extension.vim_ctrl+i", "when": "editorTextFocus && vim.active && vim.use<C-i> && !inDebugRepl" },
+
+    // Show the LazyVim-style WhichKey menu only when not typing in inputs/editor/terminal.
+    { "key": "space", "command": "whichkey.show", "when": "!inputFocus && !editorTextFocus && !terminalFocus" }
+]

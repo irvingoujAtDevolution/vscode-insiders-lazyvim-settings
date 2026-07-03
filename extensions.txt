@@ -1,0 +1,10 @@
+angular.ng-template
+ashleytarczyski-borkowicz.espresso-keepawake
+github.vscode-pull-request-github
+ms-dotnettools.csdevkit
+ms-dotnettools.csharp
+ms-dotnettools.vscode-dotnet-runtime
+polymeilex.wgsl
+rust-lang.rust-analyzer
+vscodevim.vim
+vspacecode.whichkey

@@ -1,0 +1,425 @@
+{
+  "python.defaultInterpreterPath": "c:\\Users\\jou\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "security.workspace.trust.untrustedFiles": "open",
+  "resharper.region.region": "Americas",
+  "resharper.dataSharing.allowDataSharing": false,
+  "debug.autoExpandLazyVariables": "off",
+  "explorer.confirmDelete": false,
+  "git.blame.editorDecoration.enabled": true,
+  "git.blame.statusBarItem.enabled": true,
+  "terminal.integrated.defaultProfile.windows": "Nushell",
+  "terminal.integrated.profiles.windows": {
+    "Nushell": {
+      "path": "C:\\Program Files\\nu\\nu.exe"
+    }
+  },
+  "whichkey.delay": 0,
+  "whichkey.showIcons": true,
+  "whichkey.showButtons": false,
+  "whichkey.sortOrder": "none",
+  "whichkey.bindings": [
+    { "key": " ", "name": "Find file", "type": "command", "command": "workbench.action.quickOpen" },
+    { "key": "/", "name": "Search in files", "type": "command", "command": "workbench.action.findInFiles" },
+    { "key": ":", "name": "Command palette", "type": "command", "command": "workbench.action.showCommands" },
+    { "key": "?", "name": "Show keybindings", "type": "command", "command": "workbench.action.openGlobalKeybindings" },
+    { "key": ",", "name": "Switch buffer", "type": "command", "command": "workbench.action.showAllEditors" },
+    { "key": "e", "name": "Explorer", "type": "command", "command": "workbench.view.explorer" },
+    { "key": "E", "name": "Focus explorer", "type": "command", "command": "workbench.files.action.focusFilesExplorer" },
+    { "key": "-", "name": "Split below", "type": "command", "command": "workbench.action.splitEditorDown" },
+    { "key": "|", "name": "Split right", "type": "command", "command": "workbench.action.splitEditorRight" },
+    { "key": "1", "name": "Editor 1", "type": "command", "command": "workbench.action.openEditorAtIndex1" },
+    { "key": "2", "name": "Editor 2", "type": "command", "command": "workbench.action.openEditorAtIndex2" },
+    { "key": "3", "name": "Editor 3", "type": "command", "command": "workbench.action.openEditorAtIndex3" },
+    { "key": "4", "name": "Editor 4", "type": "command", "command": "workbench.action.openEditorAtIndex4" },
+    { "key": "5", "name": "Editor 5", "type": "command", "command": "workbench.action.openEditorAtIndex5" },
+    { "key": "6", "name": "Editor 6", "type": "command", "command": "workbench.action.openEditorAtIndex6" },
+    { "key": "7", "name": "Editor 7", "type": "command", "command": "workbench.action.openEditorAtIndex7" },
+    { "key": "8", "name": "Editor 8", "type": "command", "command": "workbench.action.openEditorAtIndex8" },
+    { "key": "9", "name": "Editor 9", "type": "command", "command": "workbench.action.openEditorAtIndex9" },
+    {
+      "key": "f",
+      "name": "+File",
+      "type": "bindings",
+      "bindings": [
+        { "key": "f", "name": "Find file", "type": "command", "command": "workbench.action.quickOpen" },
+        { "key": "b", "name": "Buffers", "type": "command", "command": "workbench.action.showAllEditors" },
+        { "key": "B", "name": "Buffers all", "type": "command", "command": "workbench.action.showAllEditors" },
+        { "key": "n", "name": "New file", "type": "command", "command": "workbench.action.files.newUntitledFile" },
+        { "key": "p", "name": "Recent projects/files", "type": "command", "command": "workbench.action.openRecent" },
+        { "key": "r", "name": "Recent files", "type": "command", "command": "workbench.action.openRecent" },
+        { "key": "R", "name": "Recent files", "type": "command", "command": "workbench.action.openRecent" },
+        { "key": "s", "name": "Save file", "type": "command", "command": "workbench.action.files.save" },
+        { "key": "S", "name": "Save all", "type": "command", "command": "workbench.action.files.saveAll" },
+        { "key": "t", "name": "Terminal", "type": "command", "command": "workbench.action.terminal.focus" }
+      ]
+    },
+    {
+      "key": "s",
+      "name": "+Search/Symbols",
+      "type": "bindings",
+      "bindings": [
+        { "key": "g", "name": "Search in files", "type": "command", "command": "workbench.action.findInFiles" },
+        { "key": "w", "name": "Search buffer", "type": "command", "command": "actions.find" },
+        { "key": "W", "name": "Search workspace", "type": "command", "command": "workbench.action.findInFiles" },
+        { "key": "b", "name": "Search buffer", "type": "command", "command": "actions.find" },
+        { "key": "d", "name": "Diagnostics", "type": "command", "command": "workbench.actions.view.problems" },
+        { "key": "D", "name": "Buffer diagnostics", "type": "command", "command": "workbench.actions.view.problems" },
+        { "key": "s", "name": "Document symbols", "type": "command", "command": "workbench.action.gotoSymbol" },
+        { "key": "S", "name": "Workspace symbols", "type": "command", "command": "workbench.action.showAllSymbols" },
+        { "key": "k", "name": "Keymaps", "type": "command", "command": "workbench.action.openGlobalKeybindings" },
+        { "key": "j", "name": "Jumps", "type": "command", "command": "workbench.action.quickOpenNavigateNextInFilePicker" },
+        { "key": "r", "name": "References", "type": "command", "command": "editor.action.goToReferences" }
+      ]
+    },
+    {
+      "key": "b",
+      "name": "+Buffers",
+      "type": "bindings",
+      "bindings": [
+        { "key": "b", "name": "Alternate/recent buffer", "type": "command", "command": "workbench.action.openPreviousRecentlyUsedEditorInGroup" },
+        { "key": "d", "name": "Close buffer", "type": "command", "command": "workbench.action.closeActiveEditor" },
+        { "key": "D", "name": "Close buffer and window", "type": "command", "command": "workbench.action.closeActiveEditor" },
+        { "key": "q", "name": "Close other buffers", "type": "command", "command": "workbench.action.closeOtherEditors" },
+        { "key": "o", "name": "Close other buffers", "type": "command", "command": "workbench.action.closeOtherEditors" },
+        { "key": "n", "name": "New buffer", "type": "command", "command": "workbench.action.files.newUntitledFile" },
+        { "key": "p", "name": "Previous buffer", "type": "command", "command": "workbench.action.previousEditor" },
+        { "key": "N", "name": "Next buffer", "type": "command", "command": "workbench.action.nextEditor" },
+        { "key": "h", "name": "Move buffer left", "type": "command", "command": "workbench.action.moveEditorToLeftGroup" },
+        { "key": "l", "name": "Move buffer right", "type": "command", "command": "workbench.action.moveEditorToRightGroup" }
+      ]
+    },
+    {
+      "key": "w",
+      "name": "+Windows",
+      "type": "bindings",
+      "bindings": [
+        { "key": "s", "name": "Split below", "type": "command", "command": "workbench.action.splitEditorDown" },
+        { "key": "v", "name": "Split right", "type": "command", "command": "workbench.action.splitEditorRight" },
+        { "key": "h", "name": "Focus left", "type": "command", "command": "workbench.action.focusLeftGroup" },
+        { "key": "j", "name": "Focus below", "type": "command", "command": "workbench.action.focusBelowGroup" },
+        { "key": "k", "name": "Focus above", "type": "command", "command": "workbench.action.focusAboveGroup" },
+        { "key": "l", "name": "Focus right", "type": "command", "command": "workbench.action.focusRightGroup" },
+        { "key": "c", "name": "Close pane", "type": "command", "command": "workbench.action.closeEditorsInGroup" },
+        { "key": "d", "name": "Close pane", "type": "command", "command": "workbench.action.closeEditorsInGroup" },
+        { "key": "m", "name": "Toggle maximize pane", "type": "command", "command": "workbench.action.toggleMaximizeEditorGroup" },
+        { "key": "q", "name": "Close pane", "type": "command", "command": "workbench.action.closeEditorsInGroup" },
+        { "key": "=", "name": "Equalize panes", "type": "command", "command": "workbench.action.evenEditorWidths" }
+      ]
+    },
+    {
+      "key": "c",
+      "name": "+Code",
+      "type": "bindings",
+      "bindings": [
+        { "key": "r", "name": "Rename symbol", "type": "command", "command": "editor.action.rename" },
+        { "key": "a", "name": "Code action", "type": "command", "command": "editor.action.quickFix" },
+        { "key": "f", "name": "Format document", "type": "command", "command": "editor.action.formatDocument" },
+        { "key": "d", "name": "Line diagnostics", "type": "command", "command": "editor.action.marker.next" },
+        { "key": "D", "name": "Peek definition", "type": "command", "command": "editor.action.peekDefinition" },
+        { "key": "F", "name": "Format injected/selection", "type": "command", "command": "editor.action.formatDocument" },
+        { "key": "i", "name": "Go to implementation", "type": "command", "command": "editor.action.goToImplementation" },
+        { "key": "t", "name": "Go to type definition", "type": "command", "command": "editor.action.goToTypeDefinition" }
+      ]
+    },
+    {
+      "key": "g",
+      "name": "+Git",
+      "type": "bindings",
+      "bindings": [
+        {
+          "key": "g",
+          "name": "Lazygit",
+          "type": "commands",
+          "commands": [
+            "workbench.action.terminal.focus",
+            "workbench.action.terminal.sendSequence"
+          ],
+          "args": [
+            null,
+            { "text": "lazygit\u000D" }
+          ]
+        },
+        { "key": "s", "name": "Source control", "type": "command", "command": "workbench.view.scm" },
+        { "key": "b", "name": "Blame/SCM focus", "type": "command", "command": "workbench.scm.focus" },
+        {
+          "key": "h",
+          "name": "+Hunks",
+          "type": "bindings",
+          "bindings": [
+            { "key": "d", "name": "Next hunk", "type": "command", "command": "workbench.action.editor.nextChange" },
+            { "key": "D", "name": "Open diff", "type": "command", "command": "git.openChange" },
+            { "key": "r", "name": "Restore selected ranges", "type": "command", "command": "git.revertSelectedRanges" },
+            { "key": "s", "name": "Stage selected ranges", "type": "command", "command": "git.stageSelectedRanges" },
+            { "key": "u", "name": "Unstage selected ranges", "type": "command", "command": "git.unstageSelectedRanges" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "a",
+      "name": "+AI",
+      "type": "bindings",
+      "bindings": [
+        { "key": "a", "name": "Focus Copilot Chat", "type": "command", "command": "workbench.panel.chat.view.copilot.focus" },
+        { "key": "e", "name": "Inline chat", "type": "command", "command": "inlineChat.start" },
+        { "key": "t", "name": "Focus Copilot Chat", "type": "command", "command": "workbench.panel.chat.view.copilot.focus" },
+        { "key": "c", "name": "Close panel", "type": "command", "command": "workbench.action.closePanel" }
+      ]
+    },
+    {
+      "key": "u",
+      "name": "+UI",
+      "type": "bindings",
+      "bindings": [
+        { "key": "i", "name": "Toggle inlay hints", "type": "command", "command": "editor.action.toggleInlayHints" },
+        { "key": "h", "name": "Toggle inlay hints", "type": "command", "command": "editor.action.toggleInlayHints" },
+        { "key": "w", "name": "Toggle word wrap", "type": "command", "command": "editor.action.toggleWordWrap" },
+        { "key": "Z", "name": "Toggle maximize editor", "type": "command", "command": "workbench.action.toggleMaximizeEditorGroup" },
+        { "key": "z", "name": "Toggle Zen Mode", "type": "command", "command": "workbench.action.toggleZenMode" },
+        { "key": "m", "name": "Toggle maximized panel", "type": "command", "command": "workbench.action.toggleMaximizedPanel" }
+      ]
+    },
+    {
+      "key": "m",
+      "name": "+Markdown",
+      "type": "bindings",
+      "bindings": [
+        { "key": "p", "name": "Preview", "type": "command", "command": "markdown.showPreview" },
+        { "key": "P", "name": "Preview to side", "type": "command", "command": "markdown.showPreviewToSide" }
+      ]
+    },
+    {
+      "key": "x",
+      "name": "+Diagnostics",
+      "type": "bindings",
+      "bindings": [
+        { "key": "x", "name": "Problems", "type": "command", "command": "workbench.actions.view.problems" },
+        { "key": "X", "name": "Buffer problems", "type": "command", "command": "workbench.actions.view.problems" },
+        { "key": "q", "name": "Quickfix/problems list", "type": "command", "command": "workbench.actions.view.problems" },
+        { "key": "l", "name": "Location/problems list", "type": "command", "command": "workbench.actions.view.problems" },
+        { "key": "w", "name": "Errors and warnings", "type": "command", "command": "workbench.action.showErrorsWarnings" }
+      ]
+    },
+    {
+      "key": "q",
+      "name": "+Quit/Session",
+      "type": "bindings",
+      "bindings": [
+        { "key": "q", "name": "Quit VS Code", "type": "command", "command": "workbench.action.quit" },
+        { "key": "r", "name": "Reload window", "type": "command", "command": "workbench.action.reloadWindow" }
+      ]
+    }
+  ],
+
+  "vim.leader": "<space>",
+  "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": true,
+  "vim.timeout": 250,
+  "vim.hlsearch": true,
+  "vim.incsearch": true,
+  "vim.ignorecase": true,
+  "vim.smartcase": true,
+  "vim.surround": true,
+  "vim.sneak": true,
+  "vim.sneakUseIgnorecaseAndSmartcase": true,
+  "vim.foldfix": true,
+  "vim.easymotion": false,
+  "vim.handleKeys": {
+    "<C-h>": false,
+    "<C-j>": false,
+    "<C-k>": false,
+    "<C-l>": false,
+    "<C-/>": false,
+    "<C-\\>": false
+  },
+
+  "vim.normalModeKeyBindingsNonRecursive": [
+    { "before": ["<space>"], "commands": ["whichkey.show"] },
+    { "before": ["<leader>", "<leader>"], "commands": ["workbench.action.quickOpen"] },
+    { "before": ["<leader>", "<space>"], "commands": ["workbench.action.quickOpen"] },
+    { "before": ["<space>", "<space>"], "commands": ["workbench.action.quickOpen"] },
+    { "before": ["<leader>", ":"], "commands": ["workbench.action.showCommands"] },
+    { "before": ["<leader>", "?"], "commands": ["workbench.action.openGlobalKeybindings"] },
+    { "before": ["<leader>", "`"], "commands": ["workbench.action.openPreviousRecentlyUsedEditorInGroup"] },
+
+    { "before": ["<leader>", "f", "f"], "commands": ["workbench.action.quickOpen"] },
+    { "before": ["<leader>", "f", "b"], "commands": ["workbench.action.showAllEditors"] },
+    { "before": ["<leader>", "f", "B"], "commands": ["workbench.action.showAllEditors"] },
+    { "before": ["<leader>", "f", "n"], "commands": ["workbench.action.files.newUntitledFile"] },
+    { "before": ["<leader>", "f", "p"], "commands": ["workbench.action.openRecent"] },
+    { "before": ["<leader>", "f", "r"], "commands": ["workbench.action.openRecent"] },
+    { "before": ["<leader>", "f", "R"], "commands": ["workbench.action.openRecent"] },
+    { "before": ["<leader>", "f", "s"], "commands": ["workbench.action.files.save"] },
+    { "before": ["<leader>", "f", "S"], "commands": ["workbench.action.files.saveAll"] },
+    { "before": ["<leader>", "f", "t"], "commands": ["workbench.action.terminal.focus"] },
+
+    { "before": ["<leader>", "/"], "commands": ["workbench.action.findInFiles"] },
+    { "before": ["<leader>", "s", "g"], "commands": ["workbench.action.findInFiles"] },
+    { "before": ["<leader>", "s", "w"], "commands": ["actions.find"] },
+    { "before": ["<leader>", "s", "W"], "commands": ["workbench.action.findInFiles"] },
+    { "before": ["<leader>", "s", "b"], "commands": ["actions.find"] },
+    { "before": ["<leader>", "s", "d"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "s", "D"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "s", "s"], "commands": ["workbench.action.gotoSymbol"] },
+    { "before": ["<leader>", "s", "S"], "commands": ["workbench.action.showAllSymbols"] },
+    { "before": ["<leader>", "s", "k"], "commands": ["workbench.action.openGlobalKeybindings"] },
+    { "before": ["<leader>", "s", "c"], "commands": ["workbench.action.showCommands"] },
+    { "before": ["<leader>", "s", "C"], "commands": ["workbench.action.showCommands"] },
+    { "before": ["<leader>", "s", "q"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "s", "l"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "s", "r"], "commands": ["editor.action.goToReferences"] },
+
+    { "before": ["<leader>", "e"], "commands": ["workbench.view.explorer"] },
+    { "before": ["<leader>", "E"], "commands": ["workbench.files.action.focusFilesExplorer"] },
+
+    { "before": ["<leader>", "b", "b"], "commands": ["workbench.action.openPreviousRecentlyUsedEditorInGroup"] },
+    { "before": ["<leader>", "b", "d"], "commands": ["workbench.action.closeActiveEditor"] },
+    { "before": ["<leader>", "b", "D"], "commands": ["workbench.action.closeActiveEditor", "workbench.action.closeEditorsInGroup"] },
+    { "before": ["<leader>", "b", "q"], "commands": ["workbench.action.closeOtherEditors"] },
+    { "before": ["<leader>", "b", "o"], "commands": ["workbench.action.closeOtherEditors"] },
+    { "before": ["<leader>", "b", "n"], "commands": ["workbench.action.files.newUntitledFile"] },
+    { "before": ["<leader>", "b", "p"], "commands": ["workbench.action.previousEditor"] },
+    { "before": ["<leader>", "b", "N"], "commands": ["workbench.action.nextEditor"] },
+    { "before": ["<leader>", "b", "h"], "commands": ["workbench.action.moveEditorToLeftGroup"] },
+    { "before": ["<leader>", "b", "l"], "commands": ["workbench.action.moveEditorToRightGroup"] },
+    { "before": ["<leader>", ","], "commands": ["workbench.action.showAllEditors"] },
+    { "before": ["]", "b"], "commands": ["workbench.action.nextEditor"] },
+    { "before": ["[", "b"], "commands": ["workbench.action.previousEditor"] },
+    { "before": ["H"], "commands": ["workbench.action.previousEditor"] },
+    { "before": ["L"], "commands": ["workbench.action.nextEditor"] },
+    { "before": ["<leader>", "1"], "commands": ["workbench.action.openEditorAtIndex1"] },
+    { "before": ["<leader>", "2"], "commands": ["workbench.action.openEditorAtIndex2"] },
+    { "before": ["<leader>", "3"], "commands": ["workbench.action.openEditorAtIndex3"] },
+    { "before": ["<leader>", "4"], "commands": ["workbench.action.openEditorAtIndex4"] },
+    { "before": ["<leader>", "5"], "commands": ["workbench.action.openEditorAtIndex5"] },
+    { "before": ["<leader>", "6"], "commands": ["workbench.action.openEditorAtIndex6"] },
+    { "before": ["<leader>", "7"], "commands": ["workbench.action.openEditorAtIndex7"] },
+    { "before": ["<leader>", "8"], "commands": ["workbench.action.openEditorAtIndex8"] },
+    { "before": ["<leader>", "9"], "commands": ["workbench.action.openEditorAtIndex9"] },
+
+    { "before": ["<leader>", "w", "s"], "commands": ["workbench.action.splitEditorDown"] },
+    { "before": ["<leader>", "w", "v"], "commands": ["workbench.action.splitEditorRight"] },
+    { "before": ["<leader>", "-"], "commands": ["workbench.action.splitEditorDown"] },
+    { "before": ["<leader>", "|"], "commands": ["workbench.action.splitEditorRight"] },
+    { "before": ["<leader>", "w", "h"], "commands": ["workbench.action.focusLeftGroup"] },
+    { "before": ["<leader>", "w", "j"], "commands": ["workbench.action.focusBelowGroup"] },
+    { "before": ["<leader>", "w", "k"], "commands": ["workbench.action.focusAboveGroup"] },
+    { "before": ["<leader>", "w", "l"], "commands": ["workbench.action.focusRightGroup"] },
+    { "before": ["<leader>", "w", "m"], "commands": ["workbench.action.toggleMaximizeEditorGroup"] },
+    { "before": ["<leader>", "w", "c"], "commands": ["workbench.action.closeEditorsInGroup"] },
+    { "before": ["<leader>", "w", "d"], "commands": ["workbench.action.closeEditorsInGroup"] },
+    { "before": ["<leader>", "w", "q"], "commands": ["workbench.action.closeEditorsInGroup"] },
+    { "before": ["<leader>", "w", "="], "commands": ["workbench.action.evenEditorWidths"] },
+
+    { "before": ["<leader>", "c", "r"], "commands": ["editor.action.rename"] },
+    { "before": ["<leader>", "c", "a"], "commands": ["editor.action.quickFix"] },
+    { "before": ["<leader>", "c", "A"], "commands": ["editor.action.sourceAction"] },
+    { "before": ["<leader>", "c", "f"], "commands": ["editor.action.formatDocument"] },
+    { "before": ["<leader>", "c", "F"], "commands": ["editor.action.formatDocument"] },
+    { "before": ["<leader>", "c", "d"], "commands": ["editor.action.marker.next"] },
+    { "before": ["<leader>", "c", "D"], "commands": ["editor.action.peekDefinition"] },
+    { "before": ["<leader>", "c", "i"], "commands": ["editor.action.goToImplementation"] },
+    { "before": ["<leader>", "c", "t"], "commands": ["editor.action.goToTypeDefinition"] },
+    { "before": ["g", "d"], "commands": ["editor.action.revealDefinition"] },
+    { "before": ["g", "D"], "commands": ["editor.action.goToDeclaration"] },
+    { "before": ["g", "I"], "commands": ["references-view.findImplementations"] },
+    { "before": ["g", "i"], "commands": ["references-view.findImplementations"] },
+    { "before": ["g", "h"], "commands": ["editor.action.showHover"] },
+    { "before": ["K"], "commands": ["editor.action.showHover"] },
+    { "before": ["g", "K"], "commands": ["editor.action.triggerParameterHints"] },
+    { "before": ["g", "r"], "commands": ["references-view.findReferences"] },
+    { "before": ["g", "y"], "commands": ["editor.action.goToTypeDefinition"] },
+
+    {
+      "before": ["<leader>", "g", "g"],
+      "commands": [
+        "workbench.action.terminal.focus",
+        { "command": "workbench.action.terminal.sendSequence", "args": { "text": "lazygit\u000D" } }
+      ]
+    },
+    { "before": ["<leader>", "g", "s"], "commands": ["workbench.view.scm"] },
+    { "before": ["<leader>", "g", "b"], "commands": ["workbench.scm.focus"] },
+    { "before": ["<leader>", "g", "h", "d"], "commands": ["workbench.action.editor.nextChange"] },
+    { "before": ["<leader>", "g", "h", "D"], "commands": ["git.openChange"] },
+    { "before": ["<leader>", "g", "h", "r"], "commands": ["git.revertSelectedRanges"] },
+    { "before": ["<leader>", "g", "h", "s"], "commands": ["git.stageSelectedRanges"] },
+    { "before": ["<leader>", "g", "h", "u"], "commands": ["git.unstageSelectedRanges"] },
+
+    { "before": ["<leader>", "a", "a"], "commands": ["workbench.panel.chat.view.copilot.focus"] },
+    { "before": ["<leader>", "a", "e"], "commands": ["inlineChat.start"] },
+    { "before": ["<leader>", "a", "t"], "commands": ["workbench.panel.chat.view.copilot.focus"] },
+    { "before": ["<leader>", "a", "c"], "commands": ["workbench.action.closePanel"] },
+
+    { "before": ["<leader>", "u", "i"], "commands": ["editor.action.toggleInlayHints"] },
+    { "before": ["<leader>", "u", "h"], "commands": ["editor.action.toggleInlayHints"] },
+    { "before": ["<leader>", "u", "w"], "commands": ["editor.action.toggleWordWrap"] },
+    { "before": ["<leader>", "u", "Z"], "commands": ["workbench.action.toggleMaximizeEditorGroup"] },
+    { "before": ["<leader>", "u", "z"], "commands": ["workbench.action.toggleZenMode"] },
+    { "before": ["<leader>", "u", "m"], "commands": ["workbench.action.toggleMaximizedPanel"] },
+
+    { "before": ["<leader>", "m", "p"], "commands": ["markdown.showPreview"] },
+    { "before": ["<leader>", "m", "P"], "commands": ["markdown.showPreviewToSide"] },
+
+    { "before": ["<leader>", "x", "x"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "x", "X"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "x", "q"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "x", "l"], "commands": ["workbench.actions.view.problems"] },
+    { "before": ["<leader>", "x", "w"], "commands": ["workbench.action.showErrorsWarnings"] },
+    { "before": ["<leader>", "q", "q"], "commands": ["workbench.action.quit"] },
+    { "before": ["<leader>", "q", "r"], "commands": ["workbench.action.reloadWindow"] },
+
+    { "before": ["]", "h"], "commands": ["workbench.action.editor.nextChange"] },
+    { "before": ["[", "h"], "commands": ["workbench.action.editor.previousChange"] },
+    { "before": ["]", "c"], "commands": ["workbench.action.editor.nextChange"] },
+    { "before": ["[", "c"], "commands": ["workbench.action.editor.previousChange"] },
+    { "before": ["]", "d"], "commands": ["editor.action.marker.next"] },
+    { "before": ["[", "d"], "commands": ["editor.action.marker.prev"] },
+    { "before": ["]", "e"], "commands": ["editor.action.marker.next"] },
+    { "before": ["[", "e"], "commands": ["editor.action.marker.prev"] },
+    { "before": ["]", "w"], "commands": ["editor.action.marker.next"] },
+    { "before": ["[", "w"], "commands": ["editor.action.marker.prev"] },
+    { "before": ["]", "q"], "commands": ["editor.action.marker.next"] },
+    { "before": ["[", "q"], "commands": ["editor.action.marker.prev"] },
+    { "before": ["]", "]"], "commands": ["editor.action.wordHighlight.next"] },
+    { "before": ["[", "["], "commands": ["editor.action.wordHighlight.prev"] },
+
+    { "before": ["<C-o>"], "commands": ["workbench.action.navigateBack"] },
+    { "before": ["<C-i>"], "commands": ["workbench.action.navigateForward"] },
+
+    { "before": ["<C-d>"], "after": ["<C-d>", "z", "z"] },
+    { "before": ["<C-u>"], "after": ["<C-u>", "z", "z"] },
+    { "before": ["n"], "after": ["n", "z", "z"] },
+    { "before": ["N"], "after": ["N", "z", "z"] }
+  ],
+
+  "vim.visualModeKeyBindingsNonRecursive": [
+    { "before": ["<space>"], "commands": ["whichkey.show"] },
+    { "before": ["J"], "commands": ["editor.action.moveLinesDownAction"] },
+    { "before": ["K"], "commands": ["editor.action.moveLinesUpAction"] },
+    { "before": ["<leader>", "c", "a"], "commands": ["editor.action.quickFix"] },
+    { "before": ["<leader>", "c", "f"], "commands": ["editor.action.formatSelection"] },
+    { "before": ["<leader>", "g", "h", "r"], "commands": ["git.revertSelectedRanges"] },
+    { "before": ["<leader>", "g", "h", "s"], "commands": ["git.stageSelectedRanges"] },
+    { "before": ["<leader>", "g", "h", "u"], "commands": ["git.unstageSelectedRanges"] }
+  ],
+
+  "vim.operatorPendingModeKeyBindingsNonRecursive": [
+    { "before": ["H"], "after": ["^"] },
+    { "before": ["L"], "after": ["$"] }
+  ],
+  "files.associations": {
+    "*.jinja": "jinja"
+  },
+  "claudeCode.preferredLocation": "panel",
+  "githubPullRequests.pullBranch": "never",
+  "git.replaceTagsWhenPull": true,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "csharp": true
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "github.copilot.nextEditSuggestions.eagerness": "low"
+}
