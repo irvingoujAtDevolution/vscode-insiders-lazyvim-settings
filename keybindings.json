@@ -65,13 +65,8 @@
         "when": "editorTextFocus"
     },
     {
-        "key": "ctrl+h",
-        "command": "workbench.action.showTreeHover",
-        "when": "customTreeView && listFocus && !inputFocus"
-    },
-    {
         "key": "ctrl+k ctrl+i",
-        "command": "-workbench.action.showTreeHover",
+        "command": "workbench.action.showTreeHover",
         "when": "customTreeView && listFocus && !inputFocus"
     },
     {
@@ -246,7 +241,7 @@
     { "key": "ctrl+backquote",  "command": "workbench.action.terminal.toggleTerminal" },
     { "key": "ctrl+oem_8",      "command": "workbench.action.terminal.toggleTerminal" },
 
-    // LazyVim-style pane navigation across editor groups, side bar, panel, and terminal.
+    // LazyVim-style pane navigation: Ctrl+h/j/k/l across editor, explorer, terminal, panel, and Copilot Chat.
     { "key": "ctrl+h", "command": "workbench.action.navigateLeft", "when": "editorTextFocus && vim.active" },
     { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "editorTextFocus && vim.active" },
     { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "editorTextFocus && vim.active" },
@@ -255,10 +250,10 @@
     { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "terminalFocus" },
     { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "terminalFocus" },
     { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "terminalFocus" },
-    { "key": "ctrl+h", "command": "workbench.action.navigateLeft", "when": "sideBarFocus || panelFocus" },
-    { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "sideBarFocus || panelFocus" },
-    { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "sideBarFocus || panelFocus" },
-    { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "sideBarFocus || panelFocus" },
+    { "key": "ctrl+h", "command": "workbench.action.navigateLeft", "when": "sideBarFocus || panelFocus || auxiliaryBarFocus || inChat || inChatInput" },
+    { "key": "ctrl+j", "command": "workbench.action.navigateDown", "when": "sideBarFocus || panelFocus || auxiliaryBarFocus || inChat || inChatInput" },
+    { "key": "ctrl+k", "command": "workbench.action.navigateUp", "when": "sideBarFocus || panelFocus || auxiliaryBarFocus || inChat || inChatInput" },
+    { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "sideBarFocus || panelFocus || auxiliaryBarFocus || inChat || inChatInput" },
 
     // Match the Zed terminal toggle: editor -> focus terminal, terminal -> hide panel.
     { "key": "ctrl+/", "command": "workbench.action.terminal.focus", "when": "editorTextFocus && vim.active" },
@@ -268,7 +263,7 @@
 
     // Agent/Copilot Chat: focus with ctrl+\\ from editor, return focus left from panel without closing.
     { "key": "ctrl+\\", "command": "workbench.panel.chat.view.copilot.focus", "when": "editorTextFocus && vim.active" },
-    { "key": "ctrl+\\", "command": "workbench.action.navigateLeft", "when": "panelFocus" },
+    { "key": "ctrl+\\", "command": "workbench.action.navigateLeft", "when": "panelFocus || auxiliaryBarFocus || inChat || inChatInput" },
     { "key": "q", "command": "workbench.action.closePanel", "when": "panelFocus && !inputFocus" },
 
     // LazyVim-like Explorer operation keys.
